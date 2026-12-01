@@ -60,9 +60,8 @@ services:
     # imio.events.policy turns collective.solr on, so the site needs an `events` core.
     # Its schema lives in buildout.smartweb, which runs the Solr of every SmartWeb
     # application: fetch it from there instead of keeping a copy here.
-    # Switch the branch to main once plone62 is merged into main.
     environment:
-      - SOLR_CONF_URL=https://raw.githubusercontent.com/IMIO/buildout.smartweb/refs/heads/plone62/solr/plone/events/conf
+      - SOLR_CONF_URL=https://raw.githubusercontent.com/IMIO/buildout.smartweb/refs/heads/main/solr/plone/events/conf
     command:
       - bash
       - -ec
