@@ -1,6 +1,18 @@
 1.6.30 (unreleased)
 -------------------
 
+- imio.events.core 2.1.0
+
+    - WEB-4543 : Add an optional ``smartweb_site_url`` field on entities: the URL of the public
+      SmartWeb site of the entity (http or https). Only a Manager changes it (``cmf.ManagePortal``);
+      everyone reads it, the REST API included, so that mcp-omnia links its answers to that website.
+      [boulch]
+
+    - CITI-35 : Create the gallery images of an event sent by the e-guichet (WCS) form.
+      When a REST ``POST`` creates an event with a ``galerie_raw`` key, an ``Image`` is created in 
+      the event for each file (5 maximum).
+      [boulch]
+
 - WEB-4533 : Plone 6.2.3 migration. Extend the Plone 6.2.3 pins and the pins and
   sources of buildout.smartweb.
   [boulch]
