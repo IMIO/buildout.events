@@ -1,7 +1,13 @@
 1.7.2 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- imio.events.policy 2.0.1
+
+    - SUP-58263 : Fix the target audiences field of events: it gave a plain select with a single value since
+      ``collective.z3cform.select2`` 4.0.0, so saving an event kept only one of its audiences.
+      Taxonomy fields are edited again in the Plone select2 widget, with several values:
+      a ``collective.monkeypatcher`` patch replaces ``collective.z3cform.select2``.
+      [boulch]
 
 
 1.7.1 (2026-12-03)
