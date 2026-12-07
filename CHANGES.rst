@@ -1,6 +1,13 @@
 1.7.2 (unreleased)
 ------------------
 
+- imio.events.core 2.1.1
+
+    - WEB-4539 : ODWB (security) : ``@odwb`` and ``@odwb_entities`` now require
+      ``cmf.ManagePortal`` (was ``zope2.View``): an anonymous GET no longer pushes
+      the whole site to ODWB.
+      [boulch]
+
 - imio.events.policy 2.0.1
 
     - SUP-58263 : Fix the target audiences field of events: it gave a plain select with a single value since
