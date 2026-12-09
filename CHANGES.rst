@@ -1,7 +1,11 @@
 1.7.3 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- imio.events.core 2.1.2
+
+    - SUP-58106 : @search-filters now returns local categories in the
+      requested language (translated_in_<lang>)
+      [boulch]
 
 
 1.7.2 (2026-12-07)
